@@ -1,0 +1,259 @@
+{
+ "commit": "cd36eaf",
+ "accepted": 42,
+ "total": 51,
+ "milestones": [
+  {
+   "id": "M0",
+   "name": "Infrastruktúra",
+   "accepted": 7,
+   "total": 7,
+   "tasks": [
+    {
+     "id": "M0-T01",
+     "status": "accepted"
+    },
+    {
+     "id": "M0-T02",
+     "status": "accepted"
+    },
+    {
+     "id": "M0-T03",
+     "status": "accepted"
+    },
+    {
+     "id": "M0-T04",
+     "status": "accepted"
+    },
+    {
+     "id": "M0-T05",
+     "status": "accepted"
+    },
+    {
+     "id": "M0-T06",
+     "status": "accepted"
+    },
+    {
+     "id": "M0-T07",
+     "status": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "M1",
+   "name": "Alapok",
+   "accepted": 5,
+   "total": 5,
+   "tasks": [
+    {
+     "id": "M1-T01",
+     "status": "accepted"
+    },
+    {
+     "id": "M1-T02",
+     "status": "accepted"
+    },
+    {
+     "id": "M1-T03",
+     "status": "accepted"
+    },
+    {
+     "id": "M1-T04",
+     "status": "accepted"
+    },
+    {
+     "id": "M1-T05",
+     "status": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "name": "Játszható verzió",
+   "accepted": 13,
+   "total": 15,
+   "tasks": [
+    {
+     "id": "M2-T01",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T02",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T03",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T04",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T05",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T06",
+     "status": "todo"
+    },
+    {
+     "id": "M2-T02a",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T02c",
+     "status": "accepted"
+    },
+    {
+     "id": "P-T01",
+     "status": "accepted"
+    },
+    {
+     "id": "P-T02",
+     "status": "review"
+    },
+    {
+     "id": "P-T03",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T02f",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T01f",
+     "status": "accepted"
+    },
+    {
+     "id": "M2-T01g",
+     "status": "accepted"
+    },
+    {
+     "id": "P-T04",
+     "status": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "name": "Core alpha",
+   "accepted": 16,
+   "total": 22,
+   "tasks": [
+    {
+     "id": "M3-ADIE-STAT",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T00",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T01",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T02",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T03",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T04",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T05",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T06",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T07",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T08",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T09",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T10",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T11",
+     "status": "todo"
+    },
+    {
+     "id": "M3-T12",
+     "status": "todo"
+    },
+    {
+     "id": "M3-T13",
+     "status": "todo"
+    },
+    {
+     "id": "M3-T14",
+     "status": "todo"
+    },
+    {
+     "id": "M3-T15",
+     "status": "todo"
+    },
+    {
+     "id": "M3-QA1",
+     "status": "todo"
+    },
+    {
+     "id": "M3-T00F",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T02F",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T00G",
+     "status": "accepted"
+    },
+    {
+     "id": "M3-T00H",
+     "status": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "M5",
+   "name": "Vizuális élmény",
+   "accepted": 1,
+   "total": 1,
+   "tasks": [
+    {
+     "id": "M5-T00",
+     "status": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "M9",
+   "name": "Stabil",
+   "accepted": 0,
+   "total": 1,
+   "tasks": [
+    {
+     "id": "M9-PLAT1",
+     "status": "todo"
+    }
+   ]
+  }
+ ]
+}

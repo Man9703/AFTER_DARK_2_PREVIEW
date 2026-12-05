@@ -1,0 +1,632 @@
+[
+ {
+  "card_id": "DM-0001",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0001",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal"
+  ],
+  "similarity_group": "demo.q.series_title",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0002",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0002",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal"
+  ],
+  "similarity_group": "demo.q.small_luxury",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0003",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0003",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.compliment"
+  ],
+  "similarity_group": "demo.c.admire_work",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0004",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "challenge",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0004",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "play.lighthearted"
+  ],
+  "similarity_group": "demo.p.nickname",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0005",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "challenge",
+  "interaction": "timer",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0005",
+  "duration": 120,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "play.lighthearted"
+  ],
+  "similarity_group": "demo.p.tower",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0006",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "memory",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0006",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal"
+  ],
+  "similarity_group": "demo.m.first_meal",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0007",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0007",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal"
+  ],
+  "similarity_group": "demo.q.daily_ritual",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0008",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "shared_experience",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0008",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "affection.hold"
+  ],
+  "similarity_group": "demo.a.park_walk",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0009",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "shared_experience",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0009",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "affection.hold",
+   "talk.personal"
+  ],
+  "similarity_group": "demo.a.one_word_hug",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0010",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "challenge",
+  "interaction": "timer",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0010",
+  "duration": 30,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "movement.dance",
+   "play.lighthearted"
+  ],
+  "similarity_group": "demo.d.silly_dance",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0011",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "minigame",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0011",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "play.lighthearted"
+  ],
+  "similarity_group": "demo.p.recipe",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0012",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0012",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal"
+  ],
+  "similarity_group": "demo.q.mayor",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0013",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0013",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.compliment"
+  ],
+  "similarity_group": "demo.c.learned_from",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0014",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "minigame",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0014",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "play.lighthearted"
+  ],
+  "similarity_group": "demo.p.joint_drawing",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0015",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "question",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0015",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal"
+  ],
+  "similarity_group": "demo.q.time_travel_day",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0016",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "memory",
+  "interaction": "text",
+  "intensity": 1,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0016",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.personal",
+   "talk.compliment"
+  ],
+  "similarity_group": "demo.m.favorite_photo",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0017",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0017",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.attraction"
+  ],
+  "similarity_group": "demo.r.best_light",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0018",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0018",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "affection.kiss"
+  ],
+  "similarity_group": "demo.r.cheek_choice",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0019",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0019",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "play.flirt"
+  ],
+  "similarity_group": "demo.r.grand_entrance",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0020",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0020",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.attraction"
+  ],
+  "similarity_group": "demo.r.movie_couple",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0021",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0021",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "movement.dance"
+  ],
+  "similarity_group": "demo.r.lead_follow",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0022",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0022",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "affection.hold",
+   "affection.kiss"
+  ],
+  "similarity_group": "demo.r.old_film_greeting",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0023",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0023",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "play.flirt",
+   "talk.compliment"
+  ],
+  "similarity_group": "demo.r.love_letter",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ },
+ {
+  "card_id": "DM-0024",
+  "mode_ids": [
+   "classic_after_dark"
+  ],
+  "category": "romance",
+  "interaction": "text",
+  "intensity": 2,
+  "actor": "either",
+  "target": "either",
+  "text_key": "cards.demo.dm-0024",
+  "duration": null,
+  "requirements": [],
+  "exclusions": [],
+  "state_effects": {},
+  "consent_scope": [
+   "talk.attraction",
+   "talk.personal"
+  ],
+  "similarity_group": "demo.r.date_blooper",
+  "chain_id": null,
+  "next_events": [],
+  "selection_weight": 1.0,
+  "animation_id": null,
+  "audio_id": null,
+  "content_version": 1
+ }
+]

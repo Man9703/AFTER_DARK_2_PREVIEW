@@ -1,0 +1,11 @@
+{
+ "profile": "demo",
+ "packs": [
+  {
+   "pack": "demo/demo",
+   "sha256": "bdbe4515f9c67a568d83f87ba1c53ea6f86449bd056586ed3fdd4399bcc55fee",
+   "cards": 24
+  }
+ ],
+ "status": "status.json"
+}
